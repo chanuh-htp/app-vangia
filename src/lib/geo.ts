@@ -1,4 +1,4 @@
-import geo from "../data/geo.json";
+import geo from "@/data/geo.json";
 
 const provinces = geo.provinces as Record<string, string>;
 const wards = geo.wards as Record<string, string>;
