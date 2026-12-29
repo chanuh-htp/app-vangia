@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0d1b2e;
+  --color-navy2: #1b3a63;
+  --color-gold: #f2c552;
+  --color-brand: #cb7c2e;
+  --color-hot: #d0344a;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-serif: "Lora Variable", Georgia, serif;
+}
+
+@layer base { *, ::before, ::after { border-color: var(--color-slate-200); } }
+body { @apply bg-slate-50 text-slate-900 antialiased; }
+@layer components {
+  .field { @apply w-full rounded-md border border-slate-300 bg-slate-50 px-3 py-2.5 text-base sm:text-sm; }
+  .btn { @apply inline-flex items-center justify-center rounded px-4 py-2.5 text-sm font-bold uppercase; }
+  .panel { @apply border border-slate-300 bg-white shadow-sm; }
+}
